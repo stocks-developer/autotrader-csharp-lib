@@ -6,7 +6,7 @@ namespace com.dakshata.trading.model.platform
 	/// <summary>
 	/// Represents a platform holding.
 	/// 
-	/// @author PRITESH
+	/// @author Stocks Developer
 	/// 
 	/// </summary>
 	public interface IPlatformHolding : IPortfolioPart

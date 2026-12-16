@@ -3,7 +3,7 @@
 	/// <summary>
 	/// Platform holding.
 	/// 
-	/// @author PRITESH
+	/// @author Stocks Developer
 	/// 
 	/// </summary>
 	public class PlatformHolding : IPlatformHolding

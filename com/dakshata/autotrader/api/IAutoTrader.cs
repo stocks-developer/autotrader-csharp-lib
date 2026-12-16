@@ -11,7 +11,7 @@ namespace com.dakshata.autotrader.api
     /// <summary>
     /// AutoTrader API instance.
     /// 
-    /// @author PRITESH
+    /// @author Stocks Developer
     /// 
     /// </summary>
     public interface IAutoTrader

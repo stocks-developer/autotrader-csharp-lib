@@ -1,7 +1,7 @@
 ﻿namespace com.dakshata.constants.trading
 {
     /// <summary>
-    /// Order status set by internal trading systems.
+    /// Order status as recorded by AutoTrader Web.
     /// </summary>
     public enum OrderStatusInternal
     {

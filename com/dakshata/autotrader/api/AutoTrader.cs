@@ -336,6 +336,28 @@ namespace com.dakshata.autotrader.api
             return Execute<bool?>(POST, TRADING_URI + "/squareOffPosition", data);
         }
 
+        public IOperationResponse<bool?> SquareOffPosition(string pseudoAccount,
+            PositionCategory category, PositionType type, string exchange, string symbol,
+            bool cancelOpenOrders, int? exitPercent)
+        {
+            IDictionary<string, object> data = new Dictionary<string, object>
+            {
+                ["pseudoAccount"] = pseudoAccount,
+                ["category"] = category,
+                ["type"] = type,
+                ["exchange"] = exchange,
+                ["symbol"] = symbol,
+                ["cancelOpenOrders"] = cancelOpenOrders ? "true" : "false"
+            };
+            // Sent only for a partial square-off.
+            if (exitPercent.HasValue)
+            {
+                data["exitPercent"] = exitPercent.Value;
+            }
+
+            return Execute<bool?>(POST, TRADING_URI + "/squareOffPosition", data);
+        }
+
         public IOperationResponse<bool?> SquareOffPortfolio(string pseudoAccount,
             PositionCategory category)
         {

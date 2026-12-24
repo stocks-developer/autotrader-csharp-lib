@@ -15,7 +15,7 @@
 The **AutoTrader Web C# library** (`StocksDeveloper.AutoTraderWeb.Api`) is a broker-independent trading client for .NET. You write your strategy once in C# and run it against any broker that AutoTrader Web supports. The same function calls work on every broker, so changing broker does not mean rewriting your code.
 
 - **Broker independent.** One codebase works across 40+ Indian brokers. The system handles each broker's API and trading-symbol format for you.
-- **Full order control.** Regular, bracket, cover and advanced orders, plus modify, cancel and square-off.
+- **Full order control.** Regular, bracket, cover and advanced orders, plus modify, cancel and square-off (a whole position, or a share of it such as 50%).
 - **Bracket and cover orders on every broker.** AutoTrader's own bracket and cover orders, with a trailing stop-loss, work even on brokers that do not offer them.
 - **Read your portfolio.** Live orders, positions, holdings and margins from your code.
 - **Multi-account.** Place into one account or many at once.

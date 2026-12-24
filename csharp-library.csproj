@@ -23,7 +23,7 @@
   <!-- NuGet package metadata (was csharp-library.nuspec) -->
   <PropertyGroup>
     <PackageId>StocksDeveloper.AutoTraderWeb.Api</PackageId>
-    <Version>1.5.0</Version>
+    <Version>1.6.0</Version>
     <Title>StocksDeveloper Broker Independent Automated Trading C# API</Title>
     <Authors>Stocks Developer</Authors>
     <Company>Stocks Developer</Company>
@@ -37,7 +37,7 @@
     <RepositoryType>git</RepositoryType>
     <Copyright>Copyright © Stocks Developer</Copyright>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
-    <PackageReleaseNotes>Adds the account management APIs: FetchAllTradingAccounts, CreateTradingAccount, UpdateTradingAccount, ValidateCredentials, ValidateAccount and ValidateAllAccounts. ValidateAccount and ValidateAllAccounts are useful before the market opens, to find accounts whose broker credentials have expired.</PackageReleaseNotes>
+    <PackageReleaseNotes>Partial square-off: a new SquareOffPosition overload takes cancelOpenOrders and exitPercent, to close a share of a position (for example 50%) and keep the rest open. The share is rounded down to whole lots. The existing SquareOffPosition call is unchanged.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

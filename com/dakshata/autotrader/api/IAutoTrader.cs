@@ -267,6 +267,22 @@ namespace com.dakshata.autotrader.api
         IOperationResponse<bool?> SquareOffPosition(string pseudoAccount, PositionCategory category, PositionType type, string exchange, string symbol);
 
         /// <summary>
+        /// Submits a square-off position request that can close part of the position.
+        /// The share is worked out from the position's own size and rounded down to whole lots
+        /// (whole shares for most stocks); a share that comes to less than one lot is refused
+        /// and nothing is sent. Not available for bracket (BO) or cover (CO) order positions.
+        /// </summary>
+        /// <param name="pseudoAccount">    pseudo account </param>
+        /// <param name="category">         position category </param>
+        /// <param name="type">             position type </param>
+        /// <param name="exchange">         position exchange (broker independent exchange) </param>
+        /// <param name="symbol">           position symbol (broker independent symbol) </param>
+        /// <param name="cancelOpenOrders"> cancel any open orders for this position first </param>
+        /// <param name="exitPercent">      share of the position to close, a whole number from 1 to 100; null or 100 closes all of it </param>
+        /// <returns> true on successful acceptance of square-off request, false otherwise </returns>
+        IOperationResponse<bool?> SquareOffPosition(string pseudoAccount, PositionCategory category, PositionType type, string exchange, string symbol, bool cancelOpenOrders, int? exitPercent);
+
+        /// <summary>
         /// Submits a square-off portfolio request.
         /// </summary>
         /// <param name="pseudoAccount"> pseudo account </param>
